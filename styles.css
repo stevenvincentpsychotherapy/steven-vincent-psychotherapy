@@ -150,3 +150,18 @@
   .hero-home h1 { line-height:1.05; }
   .hero-home .subtitle { font-size:clamp(18px,5vw,23px); line-height:1.25; margin-top:12px; }
 }
+
+/* Homepage only: 20% larger Cormorant title and Toronto subtitle on mobile. */
+@media (max-width: 810px) {
+  .hero-home .hero-copy h1 {
+    font-size: clamp(40.8px, 11.4vw, 79.2px);
+  }
+  .hero-home .hero-copy .subtitle {
+    font-size: clamp(21.6px, 6vw, 27.6px);
+  }
+}
+@media (max-width: 410px) {
+  .hero-home .hero-copy h1 {
+    font-size: clamp(37.2px, 11.4vw, 46.8px);
+  }
+}
