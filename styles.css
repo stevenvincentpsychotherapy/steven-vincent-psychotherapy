@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=GFS+Baskerville&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500&family=GFS+Baskerville&family=Inter:wght@400;500;600;700&display=swap');
 :root{--cream:#f7f2e9;--brown:#362d23;--body:#4b463e;--green:#155b4c;--subtle:#7b756b;--line:rgba(54,45,35,.17);--serif:'GFS Baskerville','Baskerville',Georgia,serif;--sans:'Inter',Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,textarea{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a57b4d;outline-offset:3px}
 .site-header{min-height:76px;background:var(--cream);border-bottom:1px solid rgba(54,45,35,.12);display:flex;justify-content:center;align-items:center;padding:12px 4%;position:relative;z-index:10}.site-nav{display:flex;align-items:center;gap:28px;justify-content:center}.site-nav a{white-space:nowrap;display:inline-flex;align-items:center;height:40px;font:600 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;transition:color .2s}.site-nav a:hover,.site-nav a[aria-current="page"]:hover{color:var(--green)}.cta{background:var(--green);color:white;display:inline-flex;align-items:center;justify-content:center;text-align:center;border-radius:6px;padding:17px 25px;border:0;font:600 11px/1.2 var(--sans);letter-spacing:.055em;text-transform:uppercase;cursor:pointer;transition:background .2s,transform .2s}.cta:hover,.submit-button:hover{background:#0b463a}.site-header>.cta{position:absolute;right:4%;top:50%;transform:translateY(-50%)}.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:5px;color:var(--brown);padding:9px 13px;font-weight:600}
@@ -138,4 +138,15 @@
 }
 @media (max-width:410px) {
   .contact-copy h2 {font-size:clamp(27px,8.1vw,33px)!important}
+}
+
+/* New forest-hero typography: all titles Cormorant; only homepage is moved. */
+.hero h1 { font-family:'Cormorant',Georgia,serif; font-weight:400; }
+.hero-home { align-items:flex-end; padding-bottom:85px; }
+.hero-home h1 { line-height:1.02; letter-spacing:-.015em; }
+.hero-home .subtitle { font-family:'Cormorant',Georgia,serif; font-weight:400; font-size:clamp(23px,2.4vw,32px); line-height:1.2; letter-spacing:0; margin-top:15px; }
+@media(max-width:810px) {
+  .hero-home { padding-bottom:78px; }
+  .hero-home h1 { line-height:1.05; }
+  .hero-home .subtitle { font-size:clamp(18px,5vw,23px); line-height:1.25; margin-top:12px; }
 }
